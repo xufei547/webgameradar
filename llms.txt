@@ -1,0 +1,19 @@
+# Web Game Radar
+
+> Web Game Radar tracks brand-new browser games the week people start searching for them: what each game is, how to play it and where the official version lives.
+
+Each game page lists the developer, the official address, the controls, measured download size, the date it was checked, and when and where search interest took off. Games are embedded from their authors’ sites, never copied. Facts come from the games’ own screens; trend data comes from Google Trends.
+
+## Games
+
+- [Nyelip!](https://webgameradar.com/games/nyelip/): Nyelip! is a free browser game from Indonesia in which you ride a motorbike through rush-hour traffic on Jakarta’s Jalan TB Simatupang, from Lebak Bulus to Pasar Rebo. Nyelip is colloquial Indonesian for slipping through a gap. You start with 12,000 points, lose 30 every second, and earn points by passing cars closely without touching them. The official game is at insyntive.com/tbsimatupang.
+- [Nyelip! (Bahasa Indonesia)](https://webgameradar.com/id/games/nyelip/): Nyelip! adalah game browser gratis buatan Indonesia. Kamu naik motor menembus macet jam pulang kantor di Jalan TB Simatupang, Jakarta, dari Lebak Bulus sampai Pasar Rebo. Modalnya 12.000 poin, berkurang 30 poin tiap detik, dan bertambah kalau kamu lewat mepet di samping mobil tanpa menyenggolnya. Link resminya insyntive.com/tbsimatupang.
+- [Pamidangan](https://webgameradar.com/games/pamidangan/): Pamidangan is a free 3D browser game by Indonesian developer Farid Laksmana, based on adu domba Garut, the ram contests of Garut in West Java. You play the ram: find your distance in a 32-metre field, hold to charge, release at the right moment, and brace or dodge when the other ram comes at you. Version 0.2 has 10 rams, a practice mode and single matches. The official game is at pamidangan.faridlaksmana.com.
+- [Pamidangan (Bahasa Indonesia)](https://webgameradar.com/id/games/pamidangan/): Pamidangan adalah game 3D gratis di browser karya Farid Laksmana, diangkat dari adu domba Garut, Jawa Barat. Kamu bermain sebagai dombanya: cari jarak di lapang selebar 32 meter, tahan untuk berlari dan menyerudug, lepas di saat yang pas, lalu pasang kuda-kuda atau mengelak saat lawan datang. Versi 0.2 berisi 10 domba, mode latihan, dan pertandingan satu lawan satu. Link resminya pamidangan.faridlaksmana.com.
+- [Vale Free Drive](https://webgameradar.com/games/vale-free-drive/): Vale Free Drive is a free 3D driving game by Morax_hub that runs in a web browser. You start on foot in a forest car park, walk up to one of three cars, and drive the paved and dirt roads of a valley just after rain. There are no races, timers or scores. The official version is at vale-drive.basicdough1.chatgpt.site.
+- [Highvale](https://webgameradar.com/games/highvale/): Highvale is a free open-world driving game by Morax Hub that runs in a web browser. You choose one of 24 vehicles at Summit Lodge and roam Raven Valley: mountain roads, a lake and a city, with six weather presets and instant travel between 11 places. The first load is heavy, about 173 MB. The official version is at highvale.basicdough1.chatgpt.site.
+
+## About
+
+- [About Web Game Radar](https://webgameradar.com/about/): how games are picked, how pages are checked, and how authors can ask for changes.
+- [Privacy](https://webgameradar.com/privacy/): no cookies, no analytics; what happens when an embedded game is loaded.
